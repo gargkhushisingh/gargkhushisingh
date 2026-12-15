@@ -1,38 +1,62 @@
-# Hey, I'm Khushi! ✨
+<div align="center">
 
-### Computer Science Student | Exploring Technology & Development
+# Hey, I'm Khushi! 👋
 
-Welcome to my corner of GitHub!
+### Computer Science Undergraduate
 
-I'm a Computer Science undergraduate interested in technology, programming and exploring new ways to turn ideas into reality.
+*Exploring technology, writing code and building things along the way.*
 
-### 💻 Languages & Technologies
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="80%"/>
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="42" alt="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" alt="SQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" alt="HTML"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" alt="CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub"/>
+</div>
+
+## ✦ About Me
+
+- 🎓 Computer Science undergraduate
+- 💻 Interested in programming and technology
+- 🌱 Currently exploring web development and Git
+- 🧩 Enjoy learning, experimenting and solving problems
+- 🚀 Building my skills one project at a time
+
+## ✦ Languages & Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-### 🌱 Currently Learning
+## ✦ Currently Learning
+
 - HTML & CSS
-- Git & GitHub
-- Programming and problem solving
+- Git and GitHub
+- Programming fundamentals
+- Problem solving
 
-### 📌 What You'll Find Here
-- Academic projects
-- Coding practice
-- Personal projects
-- Experiments with new technologies
+## ✦ What I'm Working Towards
 
-### ✨ Beyond Code
-Always curious, always learning and excited to explore new possibilities.
+Building a strong foundation in computer science, exploring new technologies and creating projects that turn ideas into reality.
+
+## ✦ GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=gargkhushisingh&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+
+<img src="https://streak-stats.demolab.com?user=gargkhushisingh&theme=tokyonight&hide_border=true" width="95%"/>
+
+</div>
 
 ---
 
-*Learning, building and growing along the way.*
+<div align="center">
+
+*Thanks for stopping by! ✨*
+
+</div>
